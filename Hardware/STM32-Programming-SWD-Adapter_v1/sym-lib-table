@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "SWD_Adapter") (type "KiCad") (uri "C:/Users/timth/Desktop/Projects/STLINK-Programmer-PCB/Hardware/Libraries/SWD_Adapter.kicad_sym") (options "") (descr ""))
+)
