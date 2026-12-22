@@ -3,7 +3,7 @@ STLINK v3 compact in-circuit debugger and programmer - https://www.st.com/en/dev
 V regulator v1 - ap2112k-3.3trg1
 
 
-connector - usmerjeni ccw 4x1 b2b connector (goes in one way, "majhen"):
+connector - usmerjeni ccw 4x1 b2b connector (goes in one way, "small"):
 - https://no.rs-online.com/web/p/pcb-headers/2518115
 
 
